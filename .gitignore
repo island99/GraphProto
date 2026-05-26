@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
+
+# Private model runners and local endpoint configuration.
+scripts/run_qwen_eval.local.py
+scripts/*qwen*local*.py
+.env
+.env.*
+
+# Local model outputs.
+data/eval/*predictions*.jsonl
